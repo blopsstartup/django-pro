@@ -13,3 +13,5 @@ Schemas: `bronze`, `entrada` (base da Auditoria + CPJ), `datajud`, `silver`, `go
 `comparacao` (tarefas do paralelo, não vão para os robôs), `controle`.
 
 Nenhum script guarda senha. Acesso por autenticação do Windows.
+
+Ocorrências que mudam o paralelo: `OCORRENCIAS.md` (na pasta acima).
